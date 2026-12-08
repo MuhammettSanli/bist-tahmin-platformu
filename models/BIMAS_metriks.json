@@ -1,7 +1,7 @@
 {
   "hisse_kodu": "BIMAS",
   "en_iyi_esik": 0.005,
-  "en_iyi_tip": "finansal",
+  "en_iyi_tip": "hibrit",
   "en_iyi_algo": "lgbm",
   "sadece_finansal": {
     "accuracy": 0.637168,
@@ -33,34 +33,34 @@
     }
   },
   "hibrit": {
-    "accuracy": 0.486726,
-    "wf_acc": 0.530283,
-    "f1": 0.194444,
-    "f1_macro": 0.408911,
-    "esik": 0.55,
-    "algoritma": "xgb",
+    "accuracy": 0.575221,
+    "wf_acc": 0.565605,
+    "f1": 0.529412,
+    "f1_macro": 0.571157,
+    "esik": 0.45,
+    "algoritma": "lgbm",
     "wf": {
-      "wf_acc_ort": 0.530283,
-      "wf_f1_ort": 0.543881,
-      "wf_acc_std": 0.045299,
-      "wf_f1_std": 0.096063,
+      "wf_acc_ort": 0.565605,
+      "wf_f1_ort": 0.661609,
+      "wf_acc_std": 0.027926,
+      "wf_f1_std": 0.03661,
       "wf_katlar": 3,
       "wf_detay": [
         {
-          "acc": 0.4667,
-          "f1": 0.44
+          "acc": 0.5429,
+          "f1": 0.7037
         },
         {
-          "acc": 0.5686,
-          "f1": 0.6716
+          "acc": 0.549,
+          "f1": 0.6667
         },
         {
-          "acc": 0.5556,
-          "f1": 0.52
+          "acc": 0.6049,
+          "f1": 0.6145
         }
       ]
     }
   },
-  "iyilesme_acc": -0.150442,
-  "iyilesme_f1": -0.228143
+  "iyilesme_acc": -0.061947,
+  "iyilesme_f1": -0.065897
 }
