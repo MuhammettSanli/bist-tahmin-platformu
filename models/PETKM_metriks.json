@@ -1,66 +1,66 @@
 {
   "hisse_kodu": "PETKM",
-  "en_iyi_esik": 0.01,
+  "en_iyi_esik": 0.005,
   "en_iyi_tip": "hibrit",
-  "en_iyi_algo": "lgbm",
+  "en_iyi_algo": "xgb",
   "sadece_finansal": {
-    "accuracy": 0.5,
-    "wf_acc": 0.465774,
-    "f1": 0.412698,
-    "f1_macro": 0.488702,
+    "accuracy": 0.514851,
+    "wf_acc": 0.477549,
+    "f1": 0.473118,
+    "f1_macro": 0.511788,
     "esik": 0.5,
     "algoritma": "xgb",
     "wf": {
-      "wf_acc_ort": 0.465774,
-      "wf_f1_ort": 0.404498,
-      "wf_acc_std": 0.042247,
-      "wf_f1_std": 0.165364,
+      "wf_acc_ort": 0.477549,
+      "wf_f1_ort": 0.394823,
+      "wf_acc_std": 0.019348,
+      "wf_f1_std": 0.027785,
       "wf_katlar": 3,
       "wf_detay": [
         {
-          "acc": 0.4062,
-          "f1": 0.2192
+          "acc": 0.4609,
+          "f1": 0.3922
         },
         {
-          "acc": 0.5,
-          "f1": 0.6207
+          "acc": 0.5047,
+          "f1": 0.4301
         },
         {
-          "acc": 0.4911,
-          "f1": 0.3736
+          "acc": 0.4671,
+          "f1": 0.3622
         }
       ]
     }
   },
   "hibrit": {
-    "accuracy": 0.554054,
-    "wf_acc": 0.527552,
-    "f1": 0.685714,
-    "f1_macro": 0.459136,
+    "accuracy": 0.405941,
+    "wf_acc": 0.495799,
+    "f1": 0.433962,
+    "f1_macro": 0.404481,
     "esik": 0.5,
-    "algoritma": "lgbm",
+    "algoritma": "xgb",
     "wf": {
-      "wf_acc_ort": 0.527552,
-      "wf_f1_ort": 0.643039,
-      "wf_acc_std": 0.014314,
-      "wf_f1_std": 0.048502,
+      "wf_acc_ort": 0.495799,
+      "wf_f1_ort": 0.382314,
+      "wf_acc_std": 0.018871,
+      "wf_f1_std": 0.140029,
       "wf_katlar": 3,
       "wf_detay": [
         {
-          "acc": 0.5104,
-          "f1": 0.6759
+          "acc": 0.4696,
+          "f1": 0.1867
         },
         {
-          "acc": 0.5455,
-          "f1": 0.5745
+          "acc": 0.5047,
+          "f1": 0.4536
         },
         {
-          "acc": 0.5268,
-          "f1": 0.6788
+          "acc": 0.5132,
+          "f1": 0.5067
         }
       ]
     }
   },
-  "iyilesme_acc": 0.054054,
-  "iyilesme_f1": -0.029566
+  "iyilesme_acc": -0.10891,
+  "iyilesme_f1": -0.107307
 }
