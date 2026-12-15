@@ -1,8 +1,8 @@
 {
   "hisse_kodu": "GARAN",
   "en_iyi_esik": 0.01,
-  "en_iyi_tip": "hibrit",
-  "en_iyi_algo": "xgb",
+  "en_iyi_tip": "finansal",
+  "en_iyi_algo": "lgbm",
   "sadece_finansal": {
     "accuracy": 0.506024,
     "wf_acc": 0.516579,
@@ -33,22 +33,22 @@
     }
   },
   "hibrit": {
-    "accuracy": 0.566265,
-    "wf_acc": 0.528074,
-    "f1": 0.485714,
-    "f1_macro": 0.555357,
-    "esik": 0.5,
-    "algoritma": "xgb",
+    "accuracy": 0.481928,
+    "wf_acc": 0.505085,
+    "f1": 0.122449,
+    "f1_macro": 0.377464,
+    "esik": 0.55,
+    "algoritma": "lgbm",
     "wf": {
-      "wf_acc_ort": 0.528074,
-      "wf_f1_ort": 0.461861,
-      "wf_acc_std": 0.025169,
-      "wf_f1_std": 0.153697,
+      "wf_acc_ort": 0.505085,
+      "wf_f1_ort": 0.450889,
+      "wf_acc_std": 0.008635,
+      "wf_f1_std": 0.161016,
       "wf_katlar": 3,
       "wf_detay": [
         {
-          "acc": 0.5632,
-          "f1": 0.4062
+          "acc": 0.4943,
+          "f1": 0.3889
         },
         {
           "acc": 0.5056,
@@ -56,11 +56,11 @@
         },
         {
           "acc": 0.5154,
-          "f1": 0.3077
+          "f1": 0.2921
         }
       ]
     }
   },
-  "iyilesme_acc": 0.060241,
-  "iyilesme_f1": 0.219357
+  "iyilesme_acc": -0.024096,
+  "iyilesme_f1": 0.041464
 }
