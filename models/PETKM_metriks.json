@@ -1,7 +1,7 @@
 {
   "hisse_kodu": "PETKM",
   "en_iyi_esik": 0.005,
-  "en_iyi_tip": "hibrit",
+  "en_iyi_tip": "finansal",
   "en_iyi_algo": "xgb",
   "sadece_finansal": {
     "accuracy": 0.514851,
@@ -33,34 +33,34 @@
     }
   },
   "hibrit": {
-    "accuracy": 0.405941,
-    "wf_acc": 0.495799,
-    "f1": 0.433962,
-    "f1_macro": 0.404481,
+    "accuracy": 0.475248,
+    "wf_acc": 0.478463,
+    "f1": 0.390805,
+    "f1_macro": 0.464968,
     "esik": 0.5,
     "algoritma": "xgb",
     "wf": {
-      "wf_acc_ort": 0.495799,
-      "wf_f1_ort": 0.382314,
-      "wf_acc_std": 0.018871,
-      "wf_f1_std": 0.140029,
+      "wf_acc_ort": 0.478463,
+      "wf_f1_ort": 0.258925,
+      "wf_acc_std": 0.022248,
+      "wf_f1_std": 0.144883,
       "wf_katlar": 3,
       "wf_detay": [
         {
-          "acc": 0.4696,
-          "f1": 0.1867
+          "acc": 0.4522,
+          "f1": 0.0597
         },
         {
-          "acc": 0.5047,
-          "f1": 0.4536
+          "acc": 0.4766,
+          "f1": 0.3171
         },
         {
-          "acc": 0.5132,
-          "f1": 0.5067
+          "acc": 0.5066,
+          "f1": 0.4
         }
       ]
     }
   },
-  "iyilesme_acc": -0.10891,
-  "iyilesme_f1": -0.107307
+  "iyilesme_acc": -0.039603,
+  "iyilesme_f1": -0.04682
 }
