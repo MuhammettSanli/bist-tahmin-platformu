@@ -34,21 +34,21 @@
   },
   "hibrit": {
     "accuracy": 0.481928,
-    "wf_acc": 0.505085,
+    "wf_acc": 0.497422,
     "f1": 0.122449,
     "f1_macro": 0.377464,
     "esik": 0.55,
     "algoritma": "lgbm",
     "wf": {
-      "wf_acc_ort": 0.505085,
-      "wf_f1_ort": 0.450889,
-      "wf_acc_std": 0.008635,
-      "wf_f1_std": 0.161016,
+      "wf_acc_ort": 0.497422,
+      "wf_f1_ort": 0.441629,
+      "wf_acc_std": 0.018921,
+      "wf_f1_std": 0.165063,
       "wf_katlar": 3,
       "wf_detay": [
         {
-          "acc": 0.4943,
-          "f1": 0.3889
+          "acc": 0.4713,
+          "f1": 0.3611
         },
         {
           "acc": 0.5056,
