@@ -33,10 +33,10 @@
     }
   },
   "hibrit": {
-    "accuracy": 0.59292,
+    "accuracy": 0.584071,
     "wf_acc": 0.561313,
-    "f1": 0.574074,
-    "f1_macro": 0.592122,
+    "f1": 0.505263,
+    "f1_macro": 0.573242,
     "esik": 0.5,
     "algoritma": "lgbm",
     "wf": {
@@ -61,6 +61,6 @@
       ]
     }
   },
-  "iyilesme_acc": -0.044248,
-  "iyilesme_f1": -0.044932
+  "iyilesme_acc": -0.053097,
+  "iyilesme_f1": -0.063812
 }
