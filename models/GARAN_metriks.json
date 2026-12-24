@@ -33,17 +33,17 @@
     }
   },
   "hibrit": {
-    "accuracy": 0.481928,
-    "wf_acc": 0.504913,
-    "f1": 0.122449,
-    "f1_macro": 0.377464,
+    "accuracy": 0.493976,
+    "wf_acc": 0.507477,
+    "f1": 0.16,
+    "f1_macro": 0.398966,
     "esik": 0.55,
     "algoritma": "lgbm",
     "wf": {
-      "wf_acc_ort": 0.504913,
-      "wf_f1_ort": 0.429565,
-      "wf_acc_std": 0.024352,
-      "wf_f1_std": 0.137941,
+      "wf_acc_ort": 0.507477,
+      "wf_f1_ort": 0.43589,
+      "wf_acc_std": 0.025688,
+      "wf_f1_std": 0.131792,
       "wf_katlar": 3,
       "wf_detay": [
         {
@@ -55,12 +55,12 @@
           "f1": 0.6182
         },
         {
-          "acc": 0.5154,
-          "f1": 0.2921
+          "acc": 0.5231,
+          "f1": 0.3111
         }
       ]
     }
   },
-  "iyilesme_acc": -0.024096,
-  "iyilesme_f1": 0.041464
+  "iyilesme_acc": -0.012048,
+  "iyilesme_f1": 0.062966
 }
